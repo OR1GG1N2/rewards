@@ -6,3 +6,9 @@ dist
 .env
 config.toml
 restart.sh
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example
